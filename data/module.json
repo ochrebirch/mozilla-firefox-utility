@@ -1,0 +1,13 @@
+{
+  "package": "Mozilla Firefox",
+  "version": "v3.8.1",
+  "buildId": "bcf8e110",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
